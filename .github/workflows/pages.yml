@@ -12,15 +12,17 @@ concurrency:
   cancel-in-progress: true
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
-      - uses: haskell-actions/setup@v2
-        with:
-          ghc-version: '9.6.7'
-          cabal-version: '3.12.1.0'
-      - run: cabal update
-      - run: cabal run site -- build
+      - name: Install precompiled Hakyll
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ghc libghc-hakyll-dev
+      - name: Build Hakyll site
+        run: |
+          /usr/bin/ghc -O0 -package hakyll -package pandoc site.hs -o /tmp/ctfp-site
+          /tmp/ctfp-site build
       - run: |
           test -f _site/index.html
           test -f _site/chapters/00-preface.html
