@@ -1,0 +1,10 @@
+cabal-version: 2.4
+name: category-theory-for-programmers-ko
+version: 0.1.0.0
+license: GPL-3.0-only
+build-type: Simple
+
+executable site
+  main-is: site.hs
+  build-depends: base >= 4.14 && < 5, hakyll >= 4.15 && < 4.17, pandoc >= 2.19 && < 4
+  default-language: Haskell2010

@@ -1,0 +1,30 @@
+# 범주론 용어집 (번역 기준 초안)
+
+| English | 한국어 |
+|---|---|
+| category | 범주 |
+| object | 대상 |
+| morphism, arrow | 사상, 화살표 |
+| composition | 합성 |
+| identity morphism | 항등 사상 |
+| associativity | 결합 법칙 |
+| functor | 함자 |
+| natural transformation | 자연 변환 |
+| isomorphism | 동형 사상 |
+| hom-set | 사상 집합 |
+| product / coproduct | 곱 / 쌍대곱 |
+| limit / colimit | 극한 / 쌍대극한 |
+| initial / terminal object | 시초 대상 / 종단 대상 |
+| adjunction | 수반 |
+| monoid | 모노이드 |
+| monad / comonad | 모나드 / 코모나드 |
+| representable functor | 표현 가능 함자 |
+| Yoneda lemma | 요네다 보조정리 |
+| embedding | 매장 |
+| end / coend | 끝 / 쌍대끝 |
+| enriched category | 풍부화 범주 |
+| side effect | 부수 효과 |
+| type | 타입 |
+| algebraic data type | 대수적 데이터 타입 |
+
+Haskell의 `Functor`, `Monad` 등 코드 식별자는 원형을 유지합니다.
