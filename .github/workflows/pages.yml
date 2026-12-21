@@ -30,6 +30,16 @@ jobs:
           test -f _site/chapters/02-types-and-functions.html
           test -f _site/chapters/03-categories-great-and-small.html
           test -f _site/chapters/04-kleisli-categories.html
+          test -f _site/chapters/05-products-and-coproducts.html
+          test -f _site/images/05/initial.jpg
+          test -f _site/images/05/final.jpg
+          test -f _site/images/05/uniqueness.jpg
+          test -f _site/images/05/productpattern.jpg
+          test -f _site/images/05/productcandidates.jpg
+          test -f _site/images/05/productranking.jpg
+          test -f _site/images/05/not-a-product.jpg
+          test -f _site/images/05/coproductpattern.jpg
+          test -f _site/images/05/coproductranking.jpg
           test -f _site/images/04/piggyback.jpg
           test -f _site/images/03/monoid.jpg
           test -f _site/images/03/monoidhomset.jpg

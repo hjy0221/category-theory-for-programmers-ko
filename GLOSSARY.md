@@ -11,6 +11,13 @@
 | functor | 함자 |
 | natural transformation | 자연 변환 |
 | isomorphism | 동형 사상 |
+| universal construction | 보편 구성 |
+| opposite category | 반대 범주 |
+| duality | 쌍대성 |
+| projection / injection | 사영 / 주입 |
+| factorizer | 인수분해자 |
+| disjoint union | 서로소 합집합 |
+| injective / surjective / bijective | 단사 / 전사 / 전단사 |
 | hom-set | 사상 집합 |
 | product / coproduct | 곱 / 쌍대곱 |
 | limit / colimit | 극한 / 쌍대극한 |
