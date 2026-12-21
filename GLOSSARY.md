@@ -59,4 +59,11 @@
 | semiring / ring | 반환(半環) / 환 |
 | distributivity | 분배 법칙 |
 
+| functor laws | 함자 법칙 |
+| constant functor | 상수 함자 |
+| equational reasoning | 등식 추론 |
+| lifting | 들어 올리기 |
+| type class | 타입 클래스 |
+| small category | 작은 범주 |
+
 Haskell의 `Functor`, `Monad` 등 코드 식별자는 원형을 유지합니다.

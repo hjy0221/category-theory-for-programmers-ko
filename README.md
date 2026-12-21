@@ -20,7 +20,7 @@ Bartosz Milewski의 *Category Theory for Programmers*를 한국어로 옮기는 
 - [4. 클라이슬리 범주](chapters/04-kleisli-categories.md) — 번역 초안
 - [5. 곱과 쌍대곱](chapters/05-products-and-coproducts.md) — 번역 초안
 - [6. 간단한 대수적 데이터 타입](chapters/06-simple-algebraic-data-types.md) — 번역 초안
-- 7. 함자 — 미번역
+- [7. 함자](chapters/07-functors.md) — 번역 초안
 - 8. 함자성 — 미번역
 - 9. 함수 타입 — 미번역
 - 10. 자연 변환 — 미번역
@@ -52,7 +52,7 @@ Bartosz Milewski의 *Category Theory for Programmers*를 한국어로 옮기는 
 - 30. 로비어 이론 — 미번역
 - 31. 모나드, 모노이드, 범주 — 미번역
 
-번역 진행 중입니다. 현재 서문과 1~6장 초안이 있으며 7~31장은 번역되지 않았습니다. 감수 완료판이 아닙니다.
+번역 진행 중입니다. 현재 서문과 1~7장 초안이 있으며 8~31장은 번역되지 않았습니다. 감수 완료판이 아닙니다.
 
 ## 번역 안내
 

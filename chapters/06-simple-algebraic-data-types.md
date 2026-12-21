@@ -425,3 +425,5 @@ data List a = Nil | Cons a (List a)
 원저자: Bartosz Milewski. 영어 원문: [Simple Algebraic Data Types](https://github.com/hmemcpy/milewski-ctfp-pdf/blob/01d9453871c59e08130136f936aaa0ca10de71cb/src/content/1.6/simple-algebraic-data-types.tex). 비공식 한국어 번역 초안 · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 [이전 장: 5. 곱과 쌍대곱](05-products-and-coproducts.html)
+
+[다음 장: 7. 함자](07-functors.html)

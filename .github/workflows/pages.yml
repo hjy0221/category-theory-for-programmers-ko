@@ -32,6 +32,11 @@ jobs:
           test -f _site/chapters/04-kleisli-categories.html
           test -f _site/chapters/05-products-and-coproducts.html
           test -f _site/chapters/06-simple-algebraic-data-types.html
+          test -f _site/chapters/07-functors.html
+          test -f _site/images/07/functor.jpg
+          test -f _site/images/07/functorcompos.jpg
+          test -f _site/images/07/functorid.jpg
+          test -f _site/images/07/functormaybe.jpg
           test -f _site/images/06/pair.jpg
           test -f _site/images/05/initial.jpg
           test -f _site/images/05/final.jpg
