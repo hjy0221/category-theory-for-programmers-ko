@@ -40,3 +40,5 @@ chapter: 0
 ---
 
 원저자: Bartosz Milewski. 영어 원문: [Preface](https://github.com/hmemcpy/milewski-ctfp-pdf/blob/01d9453871c59e08130136f936aaa0ca10de71cb/src/content/0.0/preface.tex). 비공식 한국어 번역 초안이며 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)을 적용합니다.
+
+[다음 장: 1. 범주: 합성의 본질](01-category-the-essence-of-composition.html)

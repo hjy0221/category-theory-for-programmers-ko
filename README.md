@@ -14,7 +14,7 @@ Bartosz Milewski의 *Category Theory for Programmers*를 한국어로 옮기는 
 
 ### 제1부
 
-- 1. 범주: 합성의 본질 — 미번역
+- [1. 범주: 합성의 본질](chapters/01-category-the-essence-of-composition.md) — 번역 초안
 - 2. 타입과 함수 — 미번역
 - 3. 크고 작은 범주 — 미번역
 - 4. 클라이슬리 범주 — 미번역
@@ -52,7 +52,7 @@ Bartosz Milewski의 *Category Theory for Programmers*를 한국어로 옮기는 
 - 30. 로비어 이론 — 미번역
 - 31. 모나드, 모노이드, 범주 — 미번역
 
-번역 진행 중입니다. 현재 서문 초안만 있으며 나머지 31장은 번역되지 않았습니다. 감수 완료판이 아닙니다.
+번역 진행 중입니다. 현재 서문과 1장 초안이 있으며 2~31장은 번역되지 않았습니다. 감수 완료판이 아닙니다.
 
 ## 원작 및 라이선스
 
