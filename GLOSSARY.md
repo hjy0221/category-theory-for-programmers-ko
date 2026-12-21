@@ -1,5 +1,7 @@
 # 범주론 용어집 (번역 기준 초안)
 
+번역어가 모호하거나 여러 번역어가 통용되는 전문 용어는 각 장의 첫 설명에서 `한국어 (English)` 형식으로 병기하고, 이후에는 같은 한국어 용어를 사용합니다. 수식, 코드 및 식별자는 변경하지 않습니다.
+
 | English | 한국어 |
 |---|---|
 | category | 범주 |
@@ -58,12 +60,19 @@
 | monoidal category | 모노이드 범주 |
 | semiring / ring | 반환(半環) / 환 |
 | distributivity | 분배 법칙 |
-
 | functor laws | 함자 법칙 |
 | constant functor | 상수 함자 |
 | equational reasoning | 등식 추론 |
 | lifting | 들어 올리기 |
 | type class | 타입 클래스 |
 | small category | 작은 범주 |
+| category theory | 범주론 |
+| free construction | 자유 구성 |
+| identity element | 항등원 |
+| memoization | 메모이제이션 |
+| higher-order function | 고차 함수 |
+| canonical | 정준적 |
+| coproduct type | 쌍대곱 타입 |
+| Curry–Howard isomorphism | 커리-하워드 동형 |
 
 Haskell의 `Functor`, `Monad` 등 코드 식별자는 원형을 유지합니다.
