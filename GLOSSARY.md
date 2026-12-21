@@ -17,6 +17,14 @@
 | initial / terminal object | 시초 대상 / 종단 대상 |
 | adjunction | 수반 |
 | monoid | 모노이드 |
+| free category | 자유 범주 |
+| preorder | 준순서 |
+| partial order | 부분 순서 |
+| total order | 전순서 |
+| thin category | 얇은 범주 |
+| locally small category | 국소적으로 작은 범주 |
+| neutral element | 중립 원소(항등원) |
+| point-free | 점 없는 형식 |
 | monad / comonad | 모나드 / 코모나드 |
 | representable functor | 표현 가능 함자 |
 | Yoneda lemma | 요네다 보조정리 |

@@ -255,3 +255,5 @@ enum bool {
 원저자: Bartosz Milewski. 영어 원문: [Types and Functions](https://github.com/hmemcpy/milewski-ctfp-pdf/blob/01d9453871c59e08130136f936aaa0ca10de71cb/src/content/1.2/types-and-functions.tex). 비공식 한국어 번역 초안 · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 [이전 장: 1. 범주: 합성의 본질](01-category-the-essence-of-composition.html)
+
+[다음 장: 3. 크고 작은 범주](03-categories-great-and-small.html)
