@@ -26,6 +26,10 @@
 | neutral element | 중립 원소(항등원) |
 | point-free | 점 없는 형식 |
 | monad / comonad | 모나드 / 코모나드 |
+| Kleisli category | 클라이슬리 범주 |
+| endofunctor | 자기 함자 |
+| embellishment | 장식 |
+| writer monad | Writer 모나드 |
 | representable functor | 표현 가능 함자 |
 | Yoneda lemma | 요네다 보조정리 |
 | embedding | 매장 |
