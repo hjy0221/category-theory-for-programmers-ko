@@ -52,5 +52,11 @@
 | predicate | 술어 |
 | unit | 유닛 |
 | algebraic data type | 대수적 데이터 타입 |
+| product type / sum type | 곱 타입 / 합 타입 |
+| type constructor / data constructor | 타입 생성자 / 데이터 생성자 |
+| record | 레코드 |
+| monoidal category | 모노이드 범주 |
+| semiring / ring | 반환(半環) / 환 |
+| distributivity | 분배 법칙 |
 
 Haskell의 `Functor`, `Monad` 등 코드 식별자는 원형을 유지합니다.

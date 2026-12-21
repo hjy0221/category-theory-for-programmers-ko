@@ -401,3 +401,5 @@ q () = snd (m ())
 원저자: Bartosz Milewski. 영어 원문: [Products and Coproducts](https://github.com/hmemcpy/milewski-ctfp-pdf/blob/01d9453871c59e08130136f936aaa0ca10de71cb/src/content/1.5/products-and-coproducts.tex). 비공식 한국어 번역 초안 · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 [이전 장: 4. 클라이슬리 범주](04-kleisli-categories.html)
+
+[다음 장: 6. 간단한 대수적 데이터 타입](06-simple-algebraic-data-types.html)

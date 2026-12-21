@@ -31,6 +31,8 @@ jobs:
           test -f _site/chapters/03-categories-great-and-small.html
           test -f _site/chapters/04-kleisli-categories.html
           test -f _site/chapters/05-products-and-coproducts.html
+          test -f _site/chapters/06-simple-algebraic-data-types.html
+          test -f _site/images/06/pair.jpg
           test -f _site/images/05/initial.jpg
           test -f _site/images/05/final.jpg
           test -f _site/images/05/uniqueness.jpg

@@ -19,7 +19,7 @@ Bartosz Milewski · 비공식 한국어 번역 프로젝트
 - [3. 크고 작은 범주](chapters/03-categories-great-and-small.html) — 번역 초안
 - [4. 클라이슬리 범주](chapters/04-kleisli-categories.html) — 번역 초안
 - [5. 곱과 쌍대곱](chapters/05-products-and-coproducts.html) — 번역 초안
-- 6\. 간단한 대수적 데이터 타입 — 미번역
+- [6. 간단한 대수적 데이터 타입](chapters/06-simple-algebraic-data-types.html) — 번역 초안
 - 7\. 함자 — 미번역
 - 8\. 함자성 — 미번역
 - 9\. 함수 타입 — 미번역
@@ -52,4 +52,4 @@ Bartosz Milewski · 비공식 한국어 번역 프로젝트
 - 30\. 로비어 이론 — 미번역
 - 31\. 모나드, 모노이드, 범주 — 미번역
 
-현재 서문과 1~5장이 번역되었습니다. 6~31장은 준비 중입니다.
+현재 서문과 1~6장이 번역되었습니다. 7~31장은 준비 중입니다.
