@@ -27,6 +27,8 @@ jobs:
           test -f _site/index.html
           test -f _site/chapters/00-preface.html
           test -f _site/chapters/01-category-the-essence-of-composition.html
+          test -f _site/chapters/02-types-and-functions.html
+          test -f _site/images/02/img_1329.jpg
           test -f _site/images/01/img_1330.jpg
           test -f _site/images/00/img_1299.jpg
           test -f _site/images/00/beauvais_interior_supports.jpg

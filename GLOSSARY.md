@@ -25,6 +25,13 @@
 | enriched category | 풍부화 범주 |
 | side effect | 부수 효과 |
 | type | 타입 |
+| type inference | 타입 추론 |
+| bottom | 바닥값 |
+| total function / partial function | 전함수 / 부분 함수 |
+| operational semantics | 조작적 의미론 |
+| denotational semantics | 지시적 의미론 |
+| predicate | 술어 |
+| unit | 유닛 |
 | algebraic data type | 대수적 데이터 타입 |
 
 Haskell의 `Functor`, `Monad` 등 코드 식별자는 원형을 유지합니다.

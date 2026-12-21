@@ -165,3 +165,5 @@ id . f == f
 원저자: Bartosz Milewski. 영어 원문: [Category: The Essence of Composition](https://github.com/hmemcpy/milewski-ctfp-pdf/blob/01d9453871c59e08130136f936aaa0ca10de71cb/src/content/1.1/category-the-essence-of-composition.tex). 비공식 한국어 번역 초안 · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 [이전: 서문](00-preface.html)
+
+[다음 장: 2. 타입과 함수](02-types-and-functions.html)
